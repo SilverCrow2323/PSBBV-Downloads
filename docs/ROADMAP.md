@@ -37,3 +37,9 @@ Remain at the current 0.1.0 / planned baseline until the portable model, Vita ad
 
 - Workflow evidence: https://github.com/SilverCrow2323/PSBBV-Downloads/actions/runs/46179983669.
 - The node-identity contract passed on `2abf4f5`. No real download, checksum verification against a remote source or interrupted-transfer recovery on Vita is implied.
+
+
+## Core contract v1 synchronization — 2026-11-29
+
+- Linked the Downloads node to PSBBV Core's versioned manifest/lifecycle contract.
+- Added identity regression coverage for manifest schema version, Core API version and node semantic version. The pinned schema remains byte-identical to the Core contract copy; transfer cancellation, payload integrity and physical Vita storage behavior remain separate gates.
