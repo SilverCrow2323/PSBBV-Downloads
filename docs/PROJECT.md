@@ -25,3 +25,8 @@ Bound all input, network reads and allocations. Reject traversal and symlink esc
 
 ## Verified baseline
 The node manifest and schema-validation harness exist; availability remains planned. The project is not a complete transfer or settings service until domain code, host tests, VitaSDK integration and device recovery tests are present. The staged plan is in docs/ROADMAP.md.
+
+
+## Core contract synchronization — 2026-11-29
+
+This node uses `manifestVersion: 1` for the manifest shape and `apiVersion: 1.0` for its Core interface; `version` remains the Downloads node's own semantic version. The authoritative lifecycle and compatibility rules are tracked in [PSBBV Core contract PR #8](https://github.com/SilverCrow2323/PSBBV/pull/8). The local schema is a byte-identical pinned copy for offline CI validation (blob SHA-1 `624f8a3e5d5363be480489a955157b7b11900fda`).
